@@ -1,0 +1,123 @@
+{
+    "karyawan": [
+        {
+            "item": "Fotocopy KTP Suami Istri",
+            "note": "(10 lembar)",
+            "minimum": 10
+        },
+        {
+            "item": "Fotocopy Kartu Keluarga",
+            "note": "(5 lembar)",
+            "minimum": 5
+        },
+        {
+            "item": "Fotocopy buku nikah/surat cerai /akta kematian",
+            "note": "(3 lembar)",
+            "minimum": 3
+        },
+        {
+            "item": "Fotocopy NPWP",
+            "note": "(3 lembar)",
+            "minimum": 3
+        },
+        {
+            "item": "Slip Gaji",
+            "note": "(3 bulan terakhir)",
+            "minimum": 1
+        },
+        {
+            "item": "Mutasi Rekening Koran",
+            "note": "(3 bulan terakhir)",
+            "minimum": 1
+        },
+        {
+            "item": "Pas foto 3x4 warna",
+            "note": "(suami 2 lembar, istri 2 lembar)",
+            "minimum": 4
+        },
+        {
+            "item": "Materai 10 rb sesuai aplikasi bank",
+            "note": "(12 lembar)",
+            "minimum": 12
+        },
+        {
+            "item": "Fotocopy ID Card / Kartu Pegawai",
+            "minimum": 1
+        },
+        {
+            "item": "Surat keterangan masa kerja/ Fc. SK",
+            "minimum": 1
+        },
+        {
+            "item": "Surat keterangan Domisili",
+            "note": "(KTP luar kota)",
+            "minimum": 1
+        },
+        {
+            "item": "Fotocopy BPJS / KIS",
+            "note": "(3 lembar)",
+            "minimum": 3
+        }
+    ],
+    "wirausaha": [
+        {
+            "item": "Fotocopy KTP Suami Istri",
+            "note": "(10 lembar)",
+            "minimum": 10
+        },
+        {
+            "item": "Fotocopy Kartu Keluarga",
+            "note": "(5 lembar)",
+            "minimum": 5
+        },
+        {
+            "item": "Fotocopy buku nikah/surat cerai /akta kematian",
+            "note": "(3 lembar)",
+            "minimum": 3
+        },
+        {
+            "item": "Fotocopy NPWP",
+            "note": "(3 lembar)",
+            "minimum": 3
+        },
+        {
+            "item": "Pembukuan laba rugi / nota nota",
+            "note": "(6 bulan terakhir)",
+            "minimum": 1
+        },
+        {
+            "item": "Mutasi Rekening Koran",
+            "note": "(6 bulan terakhir)",
+            "minimum": 1
+        },
+        {
+            "item": "Pas foto 3x4 warna",
+            "note": "(suami 2 lembar, istri 2 lembar)",
+            "minimum": 4
+        },
+        {
+            "item": "Materai 10rb sesuai aplikasi bank",
+            "note": "(12 lembar)",
+            "minimum": 12
+        },
+        {
+            "item": "Foto tempat usaha",
+            "note": "(minimal 3 lembar)",
+            "minimum": 3
+        },
+        {
+            "item": "Surat keterangan Usaha dan keluahan",
+            "minimum": 2
+        },
+        {
+            "item": "Surat keterangan Domisili",
+            "note": "(KTP luar kota)",
+            "minimum": 1
+        },
+        {
+            "item": "Fotocopy BPJS / KIS",
+            "note": "(3 lembar)",
+            "minimum": 3
+        }
+    ]
+}
